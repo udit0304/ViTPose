@@ -68,7 +68,7 @@ class TopdownHeatmapBaseHead(nn.Module):
             image_paths.append(img_metas[i]['image_file'])
 
             if 'bbox_score' in img_metas[i]:
-                score[i] = np.array(img_metas[i]['bbox_score']).reshape(-1)
+                score[i] = np.array(img_metas[i]['bbox_score']).reshape(-1)[0]
             if bbox_ids is not None:
                 bbox_ids.append(img_metas[i]['bbox_id'])
 
